@@ -2,7 +2,9 @@
 name = "fsrc"
 version = "4.0.4"
 edition = "2021"
-description = "Embed source files into any text file"
+description = "Keep code in your docs in sync: embed source files into READMEs and Markdown with comment markers"
+keywords = ["markdown", "readme", "documentation", "embed", "snippets"]
+categories = ["command-line-utilities", "text-processing", "development-tools"]
 license = "Apache-2.0"
 repository = "https://github.com/urmzd/fsrc"
 
