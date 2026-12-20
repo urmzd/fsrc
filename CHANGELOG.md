@@ -1,5 +1,22 @@
 # Changelog
 
+<!-- sr:release 4.0.5 -->
+## 4.0.5 (2026-12-20)
+
+### Bug Fixes
+
+- **action**: authenticate the release lookup with the supplied token (#31) ([8bf6cf3](https://github.com/urmzd/fsrc/commit/8bf6cf3cb854af5f3b622f07650ba9f56570c9f8))
+
+### Misc
+
+- **cargo**: add crates.io keywords and categories for search (#30) ([c6e84b0](https://github.com/urmzd/fsrc/commit/c6e84b00f28287d75ae5554222132084599f259f))
+- use anyshot, the new tool names (#29) ([ff7b081](https://github.com/urmzd/fsrc/commit/ff7b081c81fada1a7aa552c804cc4d45347a2717))
+- **release**: pin actions and keep caches out of the publishing job (#28) ([c90ce1d](https://github.com/urmzd/fsrc/commit/c90ce1d909712edfe4e6abb118aac4d53b79603d))
+- **showcase**: recapture screenshots (#27) ([51c159f](https://github.com/urmzd/fsrc/commit/51c159fcc4ed22dc4363930b319e2970e448cfa3))
+
+[Full Changelog](https://github.com/urmzd/fsrc/compare/v4.0.4...v4.0.5)
+
+
 ## 4.0.4 (2026-10-29)
 
 ### Bug Fixes

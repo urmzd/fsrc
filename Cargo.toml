@@ -1,6 +1,6 @@
 [package]
 name = "fsrc"
-version = "4.0.4"
+version = "4.0.5"
 edition = "2021"
 description = "Keep code in your docs in sync: embed source files into READMEs and Markdown with comment markers"
 keywords = ["markdown", "readme", "documentation", "embed", "snippets"]
