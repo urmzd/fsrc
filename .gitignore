@@ -6,3 +6,7 @@ target/
 .DS_Store
 .idea/
 .worktrees/
+
+# Binary staging directories used by the release workflow.
+/artifacts/
+/release-assets/
