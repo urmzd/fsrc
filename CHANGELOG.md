@@ -1,5 +1,15 @@
 # Changelog
 
+<!-- sr:release 4.0.6 -->
+## 4.0.6 (2026-12-21)
+
+### Bug Fixes
+
+- **release**: keep staged binaries out of the Cargo package (#32) ([e9dcdce](https://github.com/urmzd/fsrc/commit/e9dcdce1cbd7529b4b4ea115b11e703bb4161d76))
+
+[Full Changelog](https://github.com/urmzd/fsrc/compare/v4.0.5...v4.0.6)
+
+
 <!-- sr:release 4.0.5 -->
 ## 4.0.5 (2026-12-20)
 
