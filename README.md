@@ -120,12 +120,12 @@ Installs the latest release to `$HOME/.local/bin` and adds it to your shell's `P
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `FSRC_VERSION` | Version to install (e.g. `v3.1.1`) | latest |
+| `FSRC_VERSION` | Version to install (e.g. `v4.0.6`) | latest |
 | `FSRC_INSTALL_DIR` | Installation directory | `$HOME/.local/bin` |
 
 **Example (pin a version):**
 ```sh
-FSRC_VERSION=v3.1.1 curl -fsSL https://raw.githubusercontent.com/urmzd/fsrc/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/urmzd/fsrc/main/install.sh | FSRC_VERSION=v4.0.6 sh
 ```
 
 ### Manual
