@@ -156,10 +156,10 @@ fsrc run --dry-run README.md
 | `files` | Space-separated list of files to process. | No | `README.md` |
 | `commit-message` | Commit message for the embedded changes. | No | `chore: embed source files` |
 | `commit-name` | Git committer name. | No | `github-actions[bot]` |
-| `commit-email` | Git committer email. | No | `github-actions[bot]@users.noreply.github.com` |
+| `commit-email` | Git committer email. | No | `41898282+github-actions[bot]@users.noreply.github.com` |
 | `commit-push` | Whether to push after committing. | No | `true` |
 | `commit-dry` | Skip the commit (dry-run mode). | No | `false` |
-| `github-token` | GitHub token for downloading the binary. | No | `${{ github.token }}` |
+| `github-token` | GitHub token for looking up releases. | No | `${{ github.token }}` |
 
 ## Usage
 

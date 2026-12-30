@@ -6,7 +6,7 @@ You are an agent working on **fsrc** — a Rust CLI tool that embeds source file
 
 ## Architecture
 
-Single Rust binary (not a workspace). Minimal dependencies: `clap` and `regex`.
+Single Rust binary (not a workspace). `clap` parses the command line, `regex` finds the markers, and `ureq` and `sha2` support self-update.
 
 | File | Role |
 |------|------|
