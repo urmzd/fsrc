@@ -18,20 +18,10 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/urmzd/fsrc" alt="License"></a>
 </p>
 
-## Showcase
-
-<p align="center"><img src="showcase/run.png" alt="fsrc run embedding files into a README" width="400"></p>
-
-<table align="center">
-  <tr>
-    <td align="center"><strong>Before</strong></td>
-    <td align="center"><strong>After</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="showcase/before.png" alt="README with empty fsrc markers" width="400"></td>
-    <td align="center"><img src="showcase/after.png" alt="README after running fsrc" width="400"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="showcase/demo.gif" alt="A README has an empty fsrc marker. After fsrc run, the marker holds the content of config.yml" width="80%">
+</p>
+<p align="center"><em>An empty marker, one command, and the README holds the real file. Recorded with fsrc 4.0.6.</em></p>
 
 ## Syntax
 

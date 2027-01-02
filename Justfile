@@ -28,7 +28,7 @@ publish:
     cargo publish --dry-run
 
 record: install
-    PATH="$(pwd)/target/release:$PATH" anyshot showme
+    anyshot run
 
 check: check-fmt lint test
 

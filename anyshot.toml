@@ -1,72 +1,75 @@
+# README demo. Record it again with `just record` after the output changes.
 [output]
 dir = "./showcase"
+formats = [{ output_type = "gif" }, { output_type = "png" }]
 
-[[output.formats]]
-output_type = "png"
-
-[[scenes]]
-type = "web"
-name = "before"
-uri = "showcase/demo/README.md"
-theme = "dark"
-full_page = true
-viewport = { width = 800, height = 260 }
-
-[[scenes]]
-type = "web"
-name = "after"
-uri = "showcase/demo/README.after.md"
-theme = "dark"
-full_page = true
-viewport = { width = 800, height = 260 }
+[font]
+family = "MonaspiceNe Nerd Font"
+size = 16
 
 [[scenes]]
 type = "terminal"
-name = "run"
+name = "demo"
 theme = "dracula"
-cols = 52
-rows = 4
-formats = [{ output_type = "png" }]
+cols = 60
+rows = 26
+frame_duration = 60
 
+# Setup: a neutral prompt
 [[scenes.interactions]]
 type = "type"
-text = "cd showcase/demo"
+text = '''export PS1='$ ' PATH="$PWD/target/release:$PATH"; cp -R showcase/demo "$(mktemp -d)/app" && cd "$_"; clear'''
+speed = 0
 hidden = true
 
 [[scenes.interactions]]
 type = "key"
 key = "enter"
 hidden = true
-
-[[scenes.interactions]]
-type = "wait"
-duration = 300
-hidden = true
-
-[[scenes.interactions]]
-type = "type"
-text = "export PS1='$ ' && clear"
-hidden = true
-
-[[scenes.interactions]]
-type = "key"
-key = "enter"
-hidden = true
-
-[[scenes.interactions]]
-type = "wait"
-duration = 300
-hidden = true
-
-[[scenes.interactions]]
-type = "type"
-text = "fsrc run README.md -o README.after.md"
-speed = 40
-
-[[scenes.interactions]]
-type = "key"
-key = "enter"
 
 [[scenes.interactions]]
 type = "wait"
 duration = 1500
+hidden = true
+
+# A README with one empty marker
+[[scenes.interactions]]
+type = "type"
+text = "cat README.md"
+speed = 50
+
+[[scenes.interactions]]
+type = "key"
+key = "enter"
+
+[[scenes.interactions]]
+type = "wait"
+duration = 2200
+
+# Fill it from the real file
+[[scenes.interactions]]
+type = "type"
+text = "fsrc run README.md"
+speed = 50
+
+[[scenes.interactions]]
+type = "key"
+key = "enter"
+
+[[scenes.interactions]]
+type = "wait"
+duration = 1200
+
+# The code is now in the README
+[[scenes.interactions]]
+type = "type"
+text = "cat README.md"
+speed = 50
+
+[[scenes.interactions]]
+type = "key"
+key = "enter"
+
+[[scenes.interactions]]
+type = "wait"
+duration = 5000
